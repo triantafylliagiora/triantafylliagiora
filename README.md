@@ -12,6 +12,8 @@ Now I'm finishing an MSc in Applied Computational Life Sciences at ZHAW (Switzer
 | [**Cancer type from gene expression**](https://github.com/triantafylliagiora/tcga-cancer-type-prediction) | PyTorch feed-forward network vs Transformer on 2,797 TCGA RNA-seq samples (5 cancer types). The simple network wins, 92.0% vs 84.6% test accuracy; most errors are colon vs rectum. |
 | [**Breast cancer classification**](https://github.com/triantafylliagiora/breast-cancer-classification) | Logistic regression, random forest, gradient boosting and a voting ensemble in scikit-learn; 99.1% test accuracy, 97.6% ± 0.8% in cross-validation, with a focus on missed cancers. |
 | [**Sequence clustering with WPGMA**](https://github.com/triantafylliagiora/genomic-sequence-clustering-wpgma) | Needleman-Wunsch alignment, Jukes-Cantor distances and WPGMA trees written from scratch, tested against SciPy. |
+| [**Bioreactor forecasting (hackathon, 2nd place)**](https://github.com/triantafylliagiora/SDSC-STEM4Health-group15) | SDSC STEM4Health hackathon: hybrid mechanistic + ML model forecasting 13 days of CHO cell culture (6.81% MAPE on hidden batches). I built the shared data split, the ML model with soft sensors and the anomaly screen. |
+| [**Fair water allocation in rural Nepal**](https://github.com/triantafylliagiora/water-allocation-optimisation) | Convex optimisation with equity weights, solved with Lagrange-Newton and simulated annealing; both reach the same optimum, and the multiplier gives the shadow price of water. |
 
 #### Tools I use
 
