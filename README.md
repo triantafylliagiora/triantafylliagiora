@@ -4,7 +4,6 @@ I trained as a biologist at the University of Crete, with a lab thesis on a poin
 
 Now I'm finishing an MSc in Applied Computational Life Sciences at ZHAW (Switzerland). My thesis is on genotyping short tandem repeats from single-cell sequencing data, working with Python, R, Rust and an HPC cluster.
 
-I'm looking for a role in **bioinformatics, computational biology or data science**, or a **PhD**, from **February 2027**.
 
 #### Projects
 
