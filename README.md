@@ -14,6 +14,7 @@ Now I'm finishing an MSc in Applied Computational Life Sciences at ZHAW (Switzer
 | [**Sequence clustering with WPGMA**](https://github.com/triantafylliagiora/genomic-sequence-clustering-wpgma) | Needleman-Wunsch alignment, Jukes-Cantor distances and WPGMA trees written from scratch, tested against SciPy. |
 | [**Bioreactor forecasting (hackathon, 2nd place)**](https://github.com/triantafylliagiora/SDSC-STEM4Health-group15) | SDSC STEM4Health hackathon: hybrid mechanistic + ML model forecasting 13 days of CHO cell culture (6.81% MAPE on hidden batches). I built the shared data split, the ML model with soft sensors and the anomaly screen. |
 | [**Fair water allocation in rural Nepal**](https://github.com/triantafylliagiora/water-allocation-optimisation) | Convex optimisation with equity weights, solved with Lagrange-Newton and simulated annealing; both reach the same optimum, and the multiplier gives the shadow price of water. |
+| [**Brain MRI ventricle segmentation**](https://github.com/triantafylliagiora/mri-ventricle-segmentation) | Training-free pipeline (N4 bias correction, multi-Otsu, morphology, 3D seed) segmenting the lateral ventricles in T2 MRI from 3 scanners; Dice 0.79 ± 0.06 against hand-traced slices. |
 
 #### Tools I use
 
